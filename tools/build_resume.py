@@ -38,11 +38,11 @@ CONTACT = [
 ]
 # Short version of the LinkedIn "About" section.
 INTRO = (
-    "Senior Machine Learning Engineer at <b>Canva</b>, building and deploying an AI agent that edits Canva "
-    "documents, from the agent harness to its evaluation and production. Previously <b>Chief Data Scientist "
-    "and Tech Lead</b> for over four years, leading teams and delivering ML projects end to end for clients. "
-    "My focus is using <b>AI agents, LLMs and machine learning to automate manual work</b>, reliably and "
-    "measurably, in production. <b>PhD in Machine Learning</b> from the University of Sydney."
+    "<b>PhD in Machine Learning and Robotics</b> from the University of Sydney: planning, Bayesian optimisation "
+    "and reinforcement learning for robots, published at ICRA, IROS and CoRL. Now Senior Machine Learning Engineer "
+    "at <b>Canva</b>, building and deploying an AI agent end to end. Previously <b>Chief Data Scientist and Tech "
+    "Lead</b> for over four years, including computer vision for aerial surveillance. Keen to bring this back to "
+    "<b>robotics</b> that perceives, plans and acts in the real world."
 )
 LANGUAGES = "French (native) · English (bilingual)"
 
